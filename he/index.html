@@ -294,7 +294,7 @@ $('send').addEventListener('click',()=>{
   if(!ln){ $('ln').classList.add('bad'); msg=msg||'נא למלא שם משפחה'; }
   if(!fn){ $('fn').classList.add('bad'); msg=msg||'נא למלא שם פרטי'; }
   if(msg){ const many=document.querySelectorAll('.bad').length>1; $('err').textContent=many?'נא למלא את כל שדות החובה':msg; if(focus) focus.scrollIntoView({behavior:'smooth',block:'center'}); return; }
-  const data={firstName:fn,lastName:ln,phone:ph,attending:come,men:come?n.men:0,women:come?n.women:0};
+  const data={lang:'he',firstName:fn,lastName:ln,phone:ph,attending:come,men:come?n.men:0,women:come?n.women:0};
   const thanks=()=>{
     $('thx').textContent= come ? 'תודה, '+fn+'! נשמח לראותכם בשמחתנו.' : 'תודה, '+fn+', שעדכנתם אותנו.';
     $('rsvp').classList.add('done'); $('rsvp').scrollIntoView({behavior:'smooth',block:'center'});
